@@ -11,7 +11,7 @@ Long before I learned to speak about myself, other people or the world, the word
 
 This archive contains 27 of my letters. In 24 letters to researchers I ask what supports a specific claim in their work. In three letters to OpenAI, Anthropic and xAI I propose changes to the rules for model responses and the way developers report test results.
 
-Kirill Shebetov · Beforeword
+Kirill Shebetov · Beforeword · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 **[Read the three company letters on the website](https://beforeword.xyz/letters/en/)** · [The Beforeword proposal](https://beforeword.xyz/proposal/en/)
 
