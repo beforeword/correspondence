@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/"><picture>
+<p><a href="https://beforeword.xyz/ru/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -13,7 +13,7 @@
 
 Кирилл Шебетов · Beforeword · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-**[Читать три письма компаниям на сайте](https://beforeword.xyz/letters/)** · [Предложение Beforeword](https://beforeword.xyz/proposal/)
+**[Читать три письма компаниям на сайте](https://beforeword.xyz/ru/letters/)** · [Предложение Beforeword](https://beforeword.xyz/ru/proposal/)
 
 [Все 24 письма исследователям](#researchers) · [Письма компаниям](#companies) · [Ответы](#status) · [Как пользоваться архивом](#about)
 
@@ -119,7 +119,7 @@
 
 - **Работать с данными.** [Каталог JSON](catalog.json) содержит все 27 записей со ссылками на тексты и подробные данные. [Устройство архива](tools/README.md) описывает сборку и проверку.
 
-[Процедура чтения beforeword](https://beforeword.xyz/model/) · [Beforeword на русском](https://beforeword.xyz/) · [Скачать архив ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
+[Процедура чтения beforeword](https://beforeword.xyz/ru/model/) · [Beforeword на русском](https://beforeword.xyz/ru/) · [Скачать архив ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
 
 Автор: **Кирилл Шебетов / beforeword** · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
 
