@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/en/"><picture>
+<p><a href="https://beforeword.xyz/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -13,7 +13,7 @@ This archive contains 27 of my letters. In 24 letters to researchers I ask what 
 
 Kirill Shebetov · Beforeword · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-**[Read the three company letters on the website](https://beforeword.xyz/letters/en/)** · [The Beforeword proposal](https://beforeword.xyz/proposal/en/)
+**[Read the three company letters on the website](https://beforeword.xyz/letters/)** · [The Beforeword proposal](https://beforeword.xyz/proposal/)
 
 [All 24 researcher letters](#researchers) · [Company letters](#companies) · [Replies](#status) · [Using the archive](#about)
 
@@ -119,7 +119,7 @@ Statuses describe the available records. Sending, delivery, reading and a substa
 
 - **Use the data.** The [JSON catalog](catalog.json) lists all 27 records with links to texts and detailed data. [Archive maintenance](tools/README.md) explains how the pages are built and checked.
 
-[beforeword reading procedure](https://beforeword.xyz/model/en/) · [Beforeword in English](https://beforeword.xyz/en/) · [Download ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
+[beforeword reading procedure](https://beforeword.xyz/model/) · [Beforeword in English](https://beforeword.xyz/) · [Download ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
 
 Author: **Kirill Shebetov / beforeword** · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
 
