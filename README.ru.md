@@ -5,7 +5,7 @@
 
 # Письма исследователям и разработчикам ИИ
 
-[English](README.md) · **Русский**
+[English](README.md) · **Русский** · [Протокол чтения](https://github.com/beforeword/protocol/blob/main/protocol/ru.md)
 
 Кирилл Шебетов · 27 открытых писем · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
@@ -121,7 +121,7 @@
 
 - **Работать с данными.** [Каталог JSON](catalog.json) содержит все 27 записей со ссылками на тексты и подробные данные. [Устройство архива](tools/README.md) описывает сборку и проверку.
 
-[Процедура чтения beforeword](https://beforeword.xyz/ru/model/) · [Beforeword на русском](https://beforeword.xyz/ru/) · [Скачать архив ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
+[Инструкция для ИИ](https://beforeword.xyz/ru/model/) · [Beforeword на русском](https://beforeword.xyz/ru/) · [Скачать архив ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
 
 **Кирилл Шебетов / beforeword** · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
 

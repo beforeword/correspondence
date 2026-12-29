@@ -5,7 +5,7 @@
 
 # Letters to researchers and AI developers
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · [Reading Protocol](https://github.com/beforeword/protocol/blob/main/protocol/en.md)
 
 Kirill Shebetov · 27 open letters · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
@@ -121,7 +121,7 @@ Statuses describe the available records. Sending, delivery, reading and a substa
 
 - **Use the data.** The [JSON catalog](catalog.json) lists all 27 records with links to texts and detailed data. [Archive maintenance](tools/README.md) explains how the pages are built and checked.
 
-[beforeword reading procedure](https://beforeword.xyz/model/) · [Beforeword in English](https://beforeword.xyz/) · [Download ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
+[AI instructions](https://beforeword.xyz/model/) · [Beforeword in English](https://beforeword.xyz/) · [Download ZIP](https://github.com/beforeword/correspondence/archive/refs/heads/main.zip)
 
 **Kirill Shebetov / beforeword** · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
 
